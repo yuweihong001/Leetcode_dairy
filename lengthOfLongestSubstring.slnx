@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="lengthOfLongestSubstring/lengthOfLongestSubstring.vcxproj" Id="13aaa4de-9307-49fc-93ca-6b7458283722" />
+</Solution>
